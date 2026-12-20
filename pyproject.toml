@@ -1,0 +1,52 @@
+# Skuld's Python package: the command `skuld` (src/skuld) and Skuld's gene model, the Rust program skuld-core, which
+# setuptools-rust builds for each platform and puts in the wheel as a script: installing the package puts skuld-core in
+# the environment's scripts folder ('bin'), beside the command. (maturin, the other common tool, does not allow a
+# Python command in a package that ships a Rust program.) The wheel's tag is set in setup.cfg. The language model runs
+# with PyTorch.
+
+[build-system]
+requires = ["setuptools>=77", "setuptools-rust>=1.9"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skuld-genes"
+version = "0.1.0"
+description = "Skuld: a gene caller for bacterial and archaeal genomes"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Lauren Michelle Lui" }, { name = "Torben Noerup Nielsen" }]
+classifiers = [
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Rust",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    # scaled_dot_product_attention, which the language model uses, came with PyTorch 2.0
+    "torch>=2.0",
+]
+
+[project.scripts]
+skuld = "skuld.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/tnn111/Skuld"
+Documentation = "https://github.com/tnn111/Skuld/tree/main/docs"
+Issues = "https://github.com/tnn111/Skuld/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+# the package's data files: the language model's calibration and its README
+[tool.setuptools.package-data]
+skuld = ["data/*"]
+
+# skuld-core, built with the crate's Cargo.lock as the tests build it, and put in the wheel as a script
+[[tool.setuptools-rust.bins]]
+target = "skuld-core"
+path = "skuld-core/Cargo.toml"
+cargo-manifest-args = ["--locked"]

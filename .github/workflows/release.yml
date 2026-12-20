@@ -1,0 +1,92 @@
+# Skuld's packages for PyPI (skuld-genes): a wheel for Linux x86-64, built in PyPA's manylinux_2_28 container so that
+# it runs on any Linux with glibc 2.28 or newer, a wheel for macOS on Apple silicon, and the source package; each is
+# installed in a new environment without PyTorch and the tests run against it (as in tests.yml). Run by hand
+# (workflow_dispatch) to build and test them; on a published GitHub release they also go to PyPI by PyPI's trusted
+# publishing: no token is stored here, but PyPI must first be told to trust this workflow (the project's "Publishing"
+# settings on pypi.org: owner tnn111, repository Skuld, workflow release.yml, environment pypi).
+name: release
+
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  wheels:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
+      - name: Rust (stable), for the macOS wheel (built on the runner itself)
+        if: runner.os == 'macOS'
+        run: rustup toolchain install stable --profile minimal && rustup default stable
+      # cibuildwheel through uv: its GitHub action wants a newer pip than the runners may have (cibuildwheel 4.4.0)
+      - name: The wheel
+        env:
+          # one wheel per platform serves every CPython from 3.10 on (cp310-abi3, setup.cfg)
+          CIBW_BUILD: cp310-*
+          # glibc Linux only: no musl (Alpine) wheel, as PyTorch has none for it
+          CIBW_SKIP: '*-musllinux_*'
+          CIBW_ARCHS_LINUX: x86_64
+          CIBW_ARCHS_MACOS: arm64
+          CIBW_MANYLINUX_X86_64_IMAGE: manylinux_2_28
+          # Rust inside the container; SKULD_GIT empty: no git commit stamped into the outputs (skuld-core/build.rs)
+          CIBW_BEFORE_ALL_LINUX: curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal
+          CIBW_ENVIRONMENT_LINUX: PATH="$HOME/.cargo/bin:$PATH" SKULD_GIT=""
+          CIBW_ENVIRONMENT_MACOS: SKULD_GIT=""
+          # tested below, without PyTorch, as tests.yml tests the wheel
+          CIBW_TEST_SKIP: '*'
+        run: uvx --from cibuildwheel==4.4.0 cibuildwheel --output-dir wheelhouse
+      - name: The wheel, installed and tested
+        run: |
+          uv venv --python 3.12 "$RUNNER_TEMP/skuld-env"
+          uv pip install --python "$RUNNER_TEMP/skuld-env/bin/python" --no-deps wheelhouse/*.whl
+          uv pip install --python "$RUNNER_TEMP/skuld-env/bin/python" numpy pytest
+          "$RUNNER_TEMP/skuld-env/bin/skuld-core" --version
+          env -u PYTHONPATH -u SKULD_CORE SKULD_TEST_INSTALLED="$RUNNER_TEMP/skuld-env/bin/skuld" "$RUNNER_TEMP/skuld-env/bin/python" -m pytest -q tests
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        with:
+          name: wheel-${{ matrix.os }}
+          path: wheelhouse/*.whl
+
+  sdist:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
+      - name: Rust (stable)
+        run: rustup toolchain install stable --profile minimal && rustup default stable
+      # the source package, and a wheel built from it alone (skuld-core compiled from the package), tested as above
+      - name: The source package, built, installed and tested
+        run: |
+          uv build --sdist --out-dir dist
+          SKULD_GIT= uv build --wheel --out-dir "$RUNNER_TEMP/from-sdist" dist/*.tar.gz
+          uv venv --python 3.12 "$RUNNER_TEMP/skuld-env"
+          uv pip install --python "$RUNNER_TEMP/skuld-env/bin/python" --no-deps "$RUNNER_TEMP"/from-sdist/*.whl
+          uv pip install --python "$RUNNER_TEMP/skuld-env/bin/python" numpy pytest
+          env -u PYTHONPATH -u SKULD_CORE SKULD_TEST_INSTALLED="$RUNNER_TEMP/skuld-env/bin/skuld" "$RUNNER_TEMP/skuld-env/bin/python" -m pytest -q tests
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
+        with:
+          name: sdist
+          path: dist/*.tar.gz
+
+  pypi:
+    if: github.event_name == 'release'
+    needs: [wheels, sdist]
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333  # v8.0.2
+        with:
+          path: dist
+          merge-multiple: true
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086  # v1.14.3

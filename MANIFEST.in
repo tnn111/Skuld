@@ -1,0 +1,6 @@
+# The source distribution: besides the Python package, the gene model's source (skuld-core), from which the wheel builds it.
+include skuld-core/Cargo.toml skuld-core/Cargo.lock skuld-core/build.rs
+graft skuld-core/src
+graft skuld-core/models
+prune skuld-core/target
+include LICENSE NOTICE README.md

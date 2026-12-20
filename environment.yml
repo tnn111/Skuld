@@ -1,0 +1,18 @@
+# The versions Skuld 0.1.0 was tested with (on macOS, the language model on Apple's GPU), for installing Skuld from its
+# source:
+#   conda env create -f environment.yml
+#   conda activate skuld
+#   pip install --no-deps .
+# Rust builds skuld-core, Skuld's gene model, during the install (1.97 or newer). conda-forge's PyTorch comes as a build
+# for NVIDIA GPUs where conda sees an NVIDIA driver, and as a CPU build otherwise.
+name: skuld
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.13
+  - pytorch=2.14.1
+  - numpy=2.5.4
+  - pip
+  - pytest=9.2.0
+  - rust>=1.97

@@ -1,0 +1,49 @@
+# Skuld's tests on every change, on Linux (x86-64) and macOS (Apple silicon): skuld-core's tests (cargo test: the unit
+# tests and the release's tests on TM7x, skuld-core/tests/release.rs) and the Python package's tests (pytest, tests/),
+# which run the skuld command with the skuld-core that cargo test built (the language model's stored scores) and the
+# language model's code with PyTorch on the CPU; then again against the wheel, built and installed (without PyTorch).
+name: tests
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md', 'docs/**', 'CITATION.cff']
+  pull_request:
+    paths-ignore: ['**.md', 'docs/**', 'CITATION.cff']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - name: Rust (stable)
+        run: rustup toolchain install stable --profile minimal && rustup default stable
+      - name: skuld-core's tests
+        working-directory: skuld-core
+        run: cargo test --release --locked
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
+      # with PyTorch for the CPU (PyTorch's own index: no CUDA libraries), so that the language model's code runs too
+      # (tests/test_scorer.py, on a tiny model with random weights); SKULD_REQUIRE_TORCH makes those tests fail, not
+      # skip, if PyTorch is missing
+      - name: The Python package's tests
+        env:
+          PYTHONPATH: src
+          SKULD_REQUIRE_TORCH: '1'
+        run: uv run --no-project --with pytest --with numpy --with torch --index https://download.pytorch.org/whl/cpu python -m pytest -q tests
+      # the package as users get it: the wheel built (skuld-core inside it), installed in a new environment without
+      # PyTorch, and the same tests run against it (tests/test_cli.py, SKULD_TEST_INSTALLED)
+      - name: The wheel, built, installed and tested
+        run: |
+          uv build --wheel --out-dir dist
+          uv venv --python 3.12 "$RUNNER_TEMP/skuld-env"
+          uv pip install --python "$RUNNER_TEMP/skuld-env/bin/python" --no-deps dist/*.whl
+          uv pip install --python "$RUNNER_TEMP/skuld-env/bin/python" numpy pytest
+          env -u PYTHONPATH -u SKULD_CORE SKULD_TEST_INSTALLED="$RUNNER_TEMP/skuld-env/bin/skuld" "$RUNNER_TEMP/skuld-env/bin/python" -m pytest -q tests

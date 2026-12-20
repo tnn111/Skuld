@@ -1,0 +1,21 @@
+[package]
+name = "skuld-core"
+version = "0.1.0"
+edition = "2024"
+# the oldest Rust that builds it (u64::isolate_lowest_one, posterior.rs; clippy checks the code against it)
+rust-version = "1.97"
+description = "Skuld's gene model: the protein-coding genes of bacterial and archaeal genomes"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/tnn111/Skuld"
+
+[dependencies]
+clap = { version = "4.6.7", features = ["derive"] }
+flate2 = "1.1.11"
+# the training file's checksum (CRC-32; already built for flate2)
+crc32fast = "1.5.6"
+
+# Whole-program optimisation: 1.5-2% faster, with outputs identical to a build without it. Rust neither fuses nor
+# reorders floating-point operations, so the arithmetic is unchanged.
+[profile.release]
+lto = "fat"
+codegen-units = 1

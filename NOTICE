@@ -1,0 +1,20 @@
+Skuld is licensed under the GNU General Public License, version 3 or (at your option) any later version (LICENSE).
+
+Third-party material in Skuld
+
+skuld-core, the gene model:
+
+- Prodigal 2.6.3 (Hyatt et al. 2010, BMC Bioinformatics 11:119; GPL-3.0). Skuld's gene model builds on Prodigal's
+  training on the genome, its scoring of starts and its choice of genes by dynamic programming, and --model prodigal
+  gives Prodigal's model.
+- HMMER and Easel (BSD-3-Clause). The amino-acid background frequencies in skuld-core/src/profile.rs are HMMER's
+  (Easel's Swiss-Prot 50.8 composition).
+- rustc-hash (MIT or Apache-2.0). skuld-core/src/fasthash.rs follows rustc's FxHasher.
+- Pfam 38.2 (CC0), Rfam 15.1 (CC0) and NCBI RefSeq data: the built-in models (skuld-core/models/README.md).
+- Rust crates built into skuld-core (skuld-core/Cargo.lock): clap and flate2 with their dependencies, under the MIT
+  licence, the Apache-2.0 licence or both (miniz_oxide also under Zlib, adler2 also under 0BSD).
+
+The skuld command:
+
+- PyTorch (BSD-3-Clause) and NumPy (BSD-3-Clause), installed as dependencies.
+- pLM-109Mf, Skuld's protein language model: its weights are an asset of this repository's release.

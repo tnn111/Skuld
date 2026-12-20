@@ -1,0 +1,530 @@
+accession	taxon	organism	taxid	gc	length	genus
+GCF_000400635.2	2	Amycolatopsis keratiniphila	129921	69	8982090	Amycolatopsis
+GCF_015101885.1	2	Massilia litorea	2769491	64.5	5347093	Massilia
+GCF_000987835.1	2	Sulfurovum lithotrophicum	206403	44.5	2217891	Sulfurovum
+GCF_019916085.1	2	Aquirufa lenticrescens	2696560	42	2505188	Aquirufa
+GCF_004135345.1	2	Xylanimonas allomyrinae	2509459	72.5	3848642	Xylanimonas
+GCF_000769405.2	2	Rhizobium brockwellii	3019932	61	7118658	Rhizobium
+GCF_046267995.1	2	Helcococcus bovis	3153252	28	1850083	Helcococcus
+GCF_021496385.1	2	Enterococcus gallinarum	1353	40.5	3488294	Enterococcus
+GCF_005377625.1	2	Desulfoglaeba alkanexedens ALDC	980445	59.5	3365583	Desulfoglaeba
+GCF_007747445.1	2	Poriferisphaera corsica	2528020	48.5	4291168	Poriferisphaera
+GCF_026072915.1	2	Akkermansia biwaensis	2946555	57	3175525	Akkermansia
+GCF_022919215.1	2	Hymenobacter cellulosilyticus	2932248	59.5	6087913	Hymenobacter
+GCF_000832905.1	2	Heyndrickxia coagulans DSM 1 = ATCC 7050	1121088	47	3366995	Heyndrickxia
+GCF_014961145.1	2	Cruoricaptor ignavus	1118202	45	2120336	Cruoricaptor
+GCF_000304315.1	2	Methylocystis hydrogenophila	187303	63.5	3773444	Methylocystis
+GCF_017815575.1	2	Desulfovibrio desulfuricans	876	57	3554892	Desulfovibrio
+GCF_964026575.1	2	Candidatus Tisiphia endosymbiont of Melanophora roralis	3066261	33	1584208	Tisiphia
+GCF_002804105.1	2	Mesoplasma melaleucae	81459	26.5	845295	Mesoplasma
+GCF_027627435.1	2	Kitasatospora cathayae	3004092	72.5	9155765	Kitasatospora
+GCF_030863885.1	2	Paracoccus actinidiae	3064531	64	4566970	Paracoccus
+GCF_021172065.1	2	Pseudocitrobacter corydidari	2891570	54	5015040	Pseudocitrobacter
+GCF_963311185.1	2	Paenibacillus nuruki	1886670	39.5	5066866	Paenibacillus
+GCF_010731115.1	2	Mycolicibacterium phocaicum	319706	67	5853197	Mycolicibacterium
+GCF_008364625.2	2	Enterobacter dykesii	2797506	56	4554876	Enterobacter
+GCF_000018885.1	2	Renibacterium salmoninarum ATCC 33209	288705	56.5	3155250	Renibacterium
+GCF_027111335.1	2	Flavobacterium aquiphilum	3003261	35	5054800	Flavobacterium
+GCF_013004105.1	2	Gemmatimonas groenlandica	2732249	65	5179092	Gemmatimonas
+GCF_007559025.1	2	Tomitella fengzijianii	2597660	71	4013250	Tomitella
+GCF_041929205.2	2	Floridaenema evergladense BLCC-F167	3153639	40	6463832	Floridaenema
+GCF_000214705.1	2	Desulfofundulus kuznetsovii DSM 6115	760568	55	3601386	Desulfofundulus
+GCF_964026805.1	2	Wolbachia endosymbiont (group A) of Agelastica alni	3066130	35.5	1479088	Wolbachia
+GCF_052055875.1	2157	Methanosphaerula subterraneus	3350244	58.5	2683614	Methanosphaerula
+GCF_003600355.1	2	Clostridium fermenticellae	2068654	31	2819963	Clostridium
+GCF_011044175.1	2	Rasiella rasia	2744027	37.5	3388965	Rasiella
+GCF_055383815.1	2	Tindallia texcoconensis	361365	40.5	3005878	Tindallia
+GCF_003074995.2	2	Edwardsiella ictaluri	67780	57.5	3844237	Edwardsiella
+GCF_007748035.1	2	Aeoliella mucimassa	2527972	58	6608792	Aeoliella
+GCF_037198315.1	2	Janibacter alittae	3115209	70	3360916	Janibacter
+GCF_900475035.1	2	Streptococcus pyogenes	1314	38.5	1746380	Streptococcus
+GCF_055686305.1	2	Psychroserpens citreus	517748	33	3586057	Psychroserpens
+GCF_964277425.1	2	Arsenophonus endosymbiont of Lipoptena cervi	363258	25	836822	Arsenophonus
+GCF_030053775.1	2	Acinetobacter corruptisaponis	3045147	42	4152000	Acinetobacter
+GCF_025311515.1	2	Limosilactobacillus vaginalis	1633	40.5	1883554	Limosilactobacillus
+GCF_001553195.1	2	Mycoplasmopsis canis PG 14	1117644	27	897443	Mycoplasmopsis
+GCF_024347135.1	2	Vibrio spartinae	1918945	45.5	5192394	Vibrio
+GCF_008727755.1	2	Microbacterium caowuchunii	2614638	70	3262719	Microbacterium
+GCF_963662535.1	2	Trichococcus flocculiformis	82803	46.5	3089699	Trichococcus
+GCF_902810445.1	2	Candidatus Nitrosacidicoccus tergens	553981	37	1811369	Nitrosacidicoccus
+GCF_900083515.1	2157	Cuniculiplasma divulgatum	1673428	37.5	1938699	Cuniculiplasma
+GCF_009936215.1	2	Athalassotoga saccharophila	1441386	40.5	2044999	Athalassotoga
+GCF_006547045.1	2	Marilutibacter alkalisoli	2591633	66.5	3857091	Marilutibacter
+GCF_022879815.1	2	Caballeronia zhejiangensis	871203	63	7412165	Caballeronia
+GCF_000183425.1	2	Marivirga tractuosa DSM 4126	643867	35.5	4516490	Marivirga
+GCF_041320245.1	2	Citrobacter meridianamericanus	2894201	51	5773871	Citrobacter
+GCF_030622045.1	2	Planctellipticum variicoloris	3064265	63.5	7276092	Planctellipticum
+GCF_001955695.1	2	Rhodoferax koreensis	1842727	66	5895641	Rhodoferax
+GCF_020215665.1	2	Blautia parvula	2877527	46.5	6247046	Blautia
+GCF_057405065.1	2	Candidatus Limousia pullorum	2840860	41.5	2700511	Limousia
+GCF_003008555.2	2	Pukyongiella litopenaei	2605946	65.5	4262966	Pukyongiella
+GCF_001465835.2	2	Planococcus kocurii	1374	41	3485580	Planococcus
+GCF_019880245.1	2157	Halobaculum roseum	2175149	68	3719897	Halobaculum
+GCF_011617705.1	2	Brevibacterium limosum	2697565	65	4253182	Brevibacterium
+GCF_023746535.1	2	Sneathiella marina	2950108	49	4067215	Sneathiella
+GCF_002216795.1	2	Brachybacterium avium	2017485	70.5	3568502	Brachybacterium
+GCF_900637755.1	2	Providencia rustigianii	158850	41.5	3864394	Providencia
+GCF_043195135.2	2	Roseixanthobacter liquoris	3119921	67	5034135	Roseixanthobacter
+GCF_047943035.1	2	Aureimonas phyllosphaerae	1166078	67.5	4679251	Aureimonas
+GCF_017354965.1	2	Shewanella sedimentimangrovi	2814293	55.5	4242357	Shewanella
+GCF_011600945.2	2	Campylobacter fetus	196	33	1804582	Campylobacter
+GCF_025345565.1	2	Thalassolituus hydrocarboniclasticus	2742796	53.5	4067951	Thalassolituus
+GCF_021049245.1	2	Radiobacillus kanasensis	2844358	39	4031766	Radiobacillus
+GCF_026013705.1	2	Algoriphagus halophytocola	2991499	43	4756369	Algoriphagus
+GCF_000017865.1	2	Pseudothermotoga lettingae TMO	416591	38.5	2135342	Pseudothermotoga
+GCF_001444425.1	2	Pseudohongiella spirulinae	1249552	54	3345119	Pseudohongiella
+GCF_037949505.1	2	Tepidibacillus marianensis	3131995	38	2965063	Tepidibacillus
+GCF_023093535.1	2157	Halovivax limisalsi	1453760	67	3894819	Halovivax
+GCF_000815105.2	2	Pandoraea pulmonicola	93221	64.5	5867621	Pandoraea
+GCF_001922385.1	2	Sphingomonas koreensis	93064	66	4819238	Sphingomonas
+GCF_900000005.1	2	Brucella vulpis	981386	57	3238137	Brucella
+GCF_002305895.1	2	Corallococcus macrosporus DSM 14697	1189310	70.5	8973512	Corallococcus
+GCF_018324385.1	2	Ferrigenium kumadai	1682490	60.5	2572603	Ferrigenium
+GCF_910589745.1	2	Candidatus Arcticimaribacter forsetii	2820661	34	2034069	Arcticimaribacter
+GCF_004421005.1	2	Pseudoduganella plicata	321984	65	5887622	Pseudoduganella
+GCF_021183565.1	2	Nocardia yamanashiensis	209247	68	8468804	Nocardia
+GCF_023573145.1	2	Aquincola tertiaricarbonis	391953	69.5	7110107	Aquincola
+GCF_024298865.1	2157	Halorarius halobius	2962671	67	4399335	Halorarius
+GCF_000340905.1	2	Candidatus Kinetoplastidibacterium galati TCC219	1208921	32.5	822140	Kinetoplastidibacterium
+GCF_000190315.1	2157	Vulcanisaeta moutnovskia 768-28	985053	42.5	2298983	Vulcanisaeta
+GCF_055381965.1	2	Lentibacillus kimchii	1542911	44	2809322	Lentibacillus
+GCF_001998885.1	2	Vagococcus penaei	633807	35	2365304	Vagococcus
+GCF_028355655.1	2	Aeromonas salmonicida	645	58.5	4954811	Aeromonas
+GCF_000213255.1	2	Mahella australiensis 50-1 BON	697281	43.5	3135972	Mahella
+GCF_900187235.1	2	Corynebacterium urealyticum	43771	64	2377532	Corynebacterium
+GCF_055384375.1	2	Thiofractor thiocamini	1095805	35	2240666	Thiofractor
+GCF_033095985.1	2	Xylocopilactobacillus apicola	2932184	37.5	2311735	Xylocopilactobacillus
+GCF_002892535.1	2	Aquella oligotrophica	2067065	36.5	2820660	Aquella
+GCF_016127255.1	2	Leuconostoc pseudomesenteroides	33968	39	2114657	Leuconostoc
+GCF_000014505.1	2	Pediococcus pentosaceus ATCC 25745	278197	37.5	1832387	Pediococcus
+GCF_055382595.1	2157	Thermodiscus maritimus	54250	53	1473551	Thermodiscus
+GCF_002216855.1	2	Paraphotobacterium marinum	1755811	31	2593992	Paraphotobacterium
+GCF_005885815.1	2	Thiomicrorhabdus sediminis	2580412	45	2373486	Thiomicrorhabdus
+GCF_002157895.1	2	Oceanisphaera profunda	1416627	50	3508860	Oceanisphaera
+GCF_031326225.1	2	Affinundibacterium cyanobacteriorum	3073561	48.5	4538647	Affinundibacterium
+GCF_000724775.3	2	Lysinibacillus fusiformis	28031	37.5	4843789	Lysinibacillus
+GCF_015167415.1	2	Kosakonia pseudosacchari	1646340	54	5003047	Kosakonia
+GCF_000092825.1	2	Segniliparus rotundus DSM 44985	640132	67	3157527	Segniliparus
+GCF_003430825.1	2157	Natrarchaeobaculum sulfurireducens	2044521	62.5	3789323	Natrarchaeobaculum
+GCF_014337255.1	2	Fusobacterium hominis	2764326	29	2072767	Fusobacterium
+GCF_001584225.1	2	Collimonas pratensis	279113	59	5585899	Collimonas
+GCF_002214645.1	2	Diaphorobacter nitroreducens	164759	66.5	4061276	Diaphorobacter
+GCF_022354085.1	2	Shigella dysenteriae	622	50.5	5192674	Shigella
+GCF_004114915.1	2	Bradyrhizobium guangxiense	1325115	64	8200121	Bradyrhizobium
+GCF_023008545.1	2157	Natribaculum luteum	1586232	63	4611642	Natribaculum
+GCF_029919255.1	2	cyanobacterium endosymbiont of Epithemia clementina EcSB	3034674	34.5	3072807	cyanobacterium
+GCF_013694245.2	2	Micromonospora robiginosa	2749844	73.5	6701061	Micromonospora
+GCF_964020185.1	2	Candidatus Lariskella endosymbiont of Hedychridium roseum	3077949	35	1585685	Lariskella
+GCF_016128195.1	2	Paraburkholderia ginsengisoli	311231	63.5	6597255	Paraburkholderia
+GCF_001870665.2	2	Roseinatronobacter bogoriensis subsp. barguzinensis	441209	59	3899419	Roseinatronobacter
+GCF_016653635.2	2	Skermanella cutis	2775420	67.5	7569752	Skermanella
+GCF_041295575.1	2	Sporosarcina pasteurii	1474	39	3298318	Sporosarcina
+GCF_050563455.1	2	Crocosphaera watsonii WH 8501	165597	37	6283531	Crocosphaera
+GCF_019703305.1	2	Helicobacter gastrocanis	2849641	48	1610826	Helicobacter
+GCF_000007765.2	2	Coxiella burnetii RSA 493	227377	42.5	2032807	Coxiella
+GCF_024347195.1	2	Aliamphritea hakodatensis	2895352	52	5208344	Aliamphritea
+GCF_006385595.1	2	Luteibacter pinisoli	2589080	66	4610696	Luteibacter
+GCF_013394595.1	2	Winogradskyella forsetii	2686077	34.5	4512651	Winogradskyella
+GCF_019670125.1	2	Agarivorans aestuarii	1563703	44.5	4687452	Agarivorans
+GCF_000214725.1	2157	Methanobacterium paludis	868131	35.5	2546541	Methanobacterium
+GCF_059724925.1	2	Bifidobacterium vespertilionis	2562524	64	3119355	Bifidobacterium
+GCF_002951615.1	2	Rahnella sikkimica	1805933	52.5	5530672	Rahnella
+GCF_013402875.1	2157	Halorarum salinum	2743089	68.5	4258755	Halorarum
+GCF_029639525.1	2	Gordonia hongkongensis	1701090	68	5175544	Gordonia
+GCF_034376045.1	2	Roseivirga spongicola	333140	40	4479953	Roseivirga
+GCF_001562195.1	2	Alteromonas stellipolaris	233316	43.5	4649146	Alteromonas
+GCF_055397225.1	2	Halodesulfovibrio oceani subsp. galateae	613184	45	4110717	Halodesulfovibrio
+GCF_001677435.1	2	Woeseia oceani	1548547	58	4059891	Woeseia
+GCF_000024505.1	2	Anaplasma centrale str. Israel	574556	50	1206806	Anaplasma
+GCF_055383675.1	2	Mediterraneibacter faecis	592978	41	3294639	Mediterraneibacter
+GCF_964020065.1	2	Spiroplasma endosymbiont of Lasioglossum malachurum	3066319	24.5	1299709	Spiroplasma
+GCF_000227665.2	2	Thiomicrospira aerophila AL3	717772	46	2158359	Thiomicrospira
+GCF_033372575.1	2	Candidatus Shikimatogenerans bostrichidophilus	2943807	15.5	156922	Shikimatogenerans
+GCF_002157205.1	2	Kushneria marisflavi	157779	59	3667185	Kushneria
+GCF_052598275.1	2157	Halococcus saccharolyticus	62319	64	3453208	Halococcus
+GCF_003515985.1	2	Lonsdalea britannica	1082704	55	4015569	Lonsdalea
+GCF_014541205.1	2	Mannheimia bovis	2770636	40	2155161	Mannheimia
+GCF_045061075.1	2	Sellimonas intestinalis	1653434	45.5	3228050	Sellimonas
+GCF_043187465.1	2	Sphingobacterium cellulitidis	1768011	37.5	4556413	Sphingobacterium
+GCF_000215085.1	2	Desulforamulus ruminis DSM 2154	696281	47	3969014	Desulforamulus
+GCF_000827125.1	2	Geoalkalibacter subterraneus	483547	56.5	3717645	Geoalkalibacter
+GCF_001305595.1	2	Azospirillum thiophilum	528244	68	7609458	Azospirillum
+GCF_003940805.1	2	Tabrizicola piscis	2494374	64	4387422	Tabrizicola
+GCF_001676725.1	2	Bordetella flabilis	463014	66	5954318	Bordetella
+GCF_030297175.1	2	Marinobacter apostichopi	3035454	58	3774518	Marinobacter
+GCF_000236685.1	2	Sphaerochaeta pleomorpha str. Grapes	158190	46	3590853	Sphaerochaeta
+GCF_001932615.1	2	Weissella jogaejeotgali	1631871	39	2149545	Weissella
+GCF_015644725.1	2	Salinimonas marina	2785918	49.5	3765169	Salinimonas
+GCF_041022165.1	2	Sinomonas puerhi	3238584	69	4289660	Sinomonas
+GCF_059705345.1	2	Sulfurimonas limnophila	3686814	34.5	2286001	Sulfurimonas
+GCF_050821495.1	2	Ottowia caeni	2870339	59.5	4284994	Ottowia
+GCF_003584645.1	2	Methylocaldum marinum	1432792	58.5	6088916	Methylocaldum
+GCF_000175295.2	2	Thermoanaerobacter brockii subsp. finnii Ako-1	509193	34.5	2344824	Thermoanaerobacter
+GCF_044053895.1	2	Levilactobacillus lettrarii	3242689	50.5	3096052	Levilactobacillus
+GCF_000183155.1	2	Riemerella anatipestifer ATCC 11845 = DSM 15868	693978	35	2155121	Riemerella
+GCF_900638305.1	2	Porphyromonas cangingivalis	36874	47.5	2404857	Porphyromonas
+GCF_003353065.1	2	Cyclonatronum proteinivorum	1457365	51.5	4294247	Cyclonatronum
+GCF_002067135.1	2	Spirosoma rigui	564064	54.5	5828404	Spirosoma
+GCF_001499655.1	2	Candidatus Protochlamydia naegleriophila	389348	42.5	3030375	Protochlamydia
+GCF_026210475.1	2	Cupriavidus cauae	2608999	67.5	5803119	Cupriavidus
+GCF_001077815.2	2	Aurantiacibacter atlanticus	1648404	58.5	3226359	Aurantiacibacter
+GCF_016728785.1	2	Thomasclavelia ramosa	1547	31.5	3543719	Thomasclavelia
+GCF_008365315.1	2	Acetobacter vaccinii	2592655	59	3082251	Acetobacter
+GCF_024925425.1	2	Curtobacterium flaccumfaciens	2035	71	3745652	Curtobacterium
+GCF_000468615.2	2	Cellulophaga baltica 18	1348584	34.5	4635105	Cellulophaga
+GCF_002073255.2	2	Pasteurella multocida	747	40.5	2335516	Pasteurella
+GCF_023614525.1	2	Peptoniphilus genitalis	3036303	34.5	1917962	Peptoniphilus
+GCF_000024905.1	2	Thermanaerovibrio acidaminovorans DSM 6589	525903	64	1848474	Thermanaerovibrio
+GCF_005144425.2	2	Agrobacterium larrymoorei	160699	57	5083402	Agrobacterium
+GCF_002504165.1	2	Pacificitalea manganoxidans	1411902	65	3956796	Pacificitalea
+GCF_008087665.1	2	Mariniblastus fucicola	980251	53.5	6570840	Mariniblastus
+GCF_014656585.1	2	Lactobacillus kefiranofaciens	267818	37.5	2173634	Lactobacillus
+GCF_000018305.1	2157	Caldivirga maquilingensis IC-167	397948	43	2077567	Caldivirga
+GCF_008274805.1	2	Oryzomicrobium terrae	1735038	66	3526415	Oryzomicrobium
+GCF_006770285.1	2	Pseudolactococcus paracarnosus	2749962	38	2265140	Pseudolactococcus
+GCF_017094525.1	2157	Halapricum desulfuricans	2841257	64	2893909	Halapricum
+GCF_900636765.1	2	Neisseria canis	493	49.5	2569389	Neisseria
+GCF_036153515.1	2	Williamsia herbipolensis	1603258	69	4711874	Williamsia
+GCF_003516125.1	2	Cronobacter sakazakii	28141	57	4437993	Cronobacter
+GCF_011405655.2	2	Adlercreutzia hattorii	2707299	63	2908404	Adlercreutzia
+GCF_900638635.1	2	Bartonella vinsonii	33047	39	1995085	Bartonella
+GCF_013377195.1	2	Bisgaardia hudsonensis	109472	33.5	2125638	Bisgaardia
+GCF_038447505.2	2	Rhodococcus aromaticivorans	186196	67	9527724	Rhodococcus
+GCF_000025325.1	2157	Haloterrigena turkmenica DSM 5511	543526	64.5	5440782	Haloterrigena
+GCF_027247405.1	2	Jatrophihabitans cynanchi	2944128	70.5	4515412	Jatrophihabitans
+GCF_034423775.1	2	Thalassovivens spotae	3103127	50.5	3622411	Thalassovivens
+GCF_044795995.1	2	Ureibacillus chungkukjangi	1202712	36.5	4339153	Ureibacillus
+GCF_052654495.1	2	Clavibacter rahimiani	3395374	73.5	3178958	Clavibacter
+GCF_000015765.1	2157	Methanocorpusculum labreanum Z	410358	50	1804962	Methanocorpusculum
+GCF_023195815.2	2	Ignavigranum ruoffiae	89093	39.5	1949382	Ignavigranum
+GCF_027941775.1	2	Tenacibaculum pacificus	3018314	29.5	2791743	Tenacibaculum
+GCF_043187485.1	2	Anaerococcus martiniensis	3115615	32.5	1616208	Anaerococcus
+GCF_014058425.1	2	Companilactobacillus pabuli	2714036	35.5	2497143	Companilactobacillus
+GCF_000013145.1	2	Ehrlichia chaffeensis str. Arkansas	205920	30	1176248	Ehrlichia
+GCF_003534205.1	2	Paenilisteria weihenstephanensis	1006155	41.5	3406292	Paenilisteria
+GCF_002813775.1	2	Candidatus Thiodictyon syntrophicum	1166950	66	7738984	Thiodictyon
+GCF_030440365.2	2	[Borrelia] lusitaniae	100177	28	1202374	Borrelia
+GCF_021398215.2	2	Arthrobacter polaris	2813727	59	4172959	Arthrobacter
+GCF_045866535.1	2	Parvimonas parva	2769485	28.5	1447534	Parvimonas
+GCF_014621655.1	2	Empedobacter stercoris	1628248	32	2839791	Empedobacter
+GCF_003991975.1	2	Entomomonas moraniae	2213226	38	3337477	Entomomonas
+GCF_020731415.3	2	Phyllobacterium meliloti	555317	55	5074034	Phyllobacterium
+GCF_030440425.1	2	Microbulbifer spongiae	2944933	53.5	4478124	Microbulbifer
+GCF_000023705.1	2	Methylotenera mobilis JLW8	583345	45.5	2547570	Methylotenera
+GCF_056781655.1	2	Mesorhizobium bavaricum	3699289	62	7900838	Mesorhizobium
+GCF_000422085.1	2	Serratia liquefaciens ATCC 27592	1346614	55.5	5282719	Serratia
+GCF_000007985.2	2	Geobacter sulfurreducens PCA	243231	61	3814128	Geobacter
+GCF_002795805.1	2	Mariprofundus aestuarium	1921086	51.5	2537610	Mariprofundus
+GCF_000217655.1	2	Treponema paraluiscuniculi Cuniculi A	545776	52.5	1133390	Treponema
+GCF_021654575.1	2	Desulfoluna limicola	2810562	55	6263790	Desulfoluna
+GCF_044872765.1	2	Micrococcus antarcticus	86171	73	2608523	Micrococcus
+GCF_000006985.1	2	Chlorobaculum tepidum TLS	194439	56.5	2154946	Chlorobaculum
+GCF_001729245.1	2	Leptospira tipperaryensis	2564040	42.5	4591888	Leptospira
+GCF_022631235.3	2	Psychrobacter raelei	2565531	44.5	3165292	Psychrobacter
+GCF_900476125.1	2	Metamycoplasma alkalescens	45363	25.5	821059	Metamycoplasma
+GCF_049860565.1	2	Desulfitobacterium nosdiversum	3375356	41.5	4259800	Desulfitobacterium
+GCF_007750655.1	2	Rohdeia mirabilis	2528008	70.5	4954743	Rohdeia
+GCF_018024495.1	2	Agromyces archimandritae	2781962	71.5	3453307	Agromyces
+GCF_017654485.1	2	Roseomonas marmotae	2768161	69	4833053	Roseomonas
+GCF_001663155.1	2	Altererythrobacter ishigakiensis	476157	57	2673978	Altererythrobacter
+GCF_001747425.1	2	Actinoalloteichus hymeniacidonis	340345	68	6306386	Actinoalloteichus
+GCF_004126515.1	2157	Halorubrum ezzemoulense	337243	66.5	3726301	Halorubrum
+GCF_000194605.1	2	Fluviicola taffensis DSM 16823	755732	36.5	4633577	Fluviicola
+GCF_007954585.1	2	Pistricoccus aurantiacus	1883414	60	3781193	Pistricoccus
+GCF_018406505.1	2	Veillonella orientalis	2682455	38.5	2072807	Veillonella
+GCF_054604395.1	2	Stutzerimonas nitrititolerans	2482751	63	4262259	Stutzerimonas
+GCF_052057775.1	2157	Methanococcoides mangrovi	3439061	44.5	2471233	Methanococcoides
+GCF_045062245.2	2	Pilosibacter rotomagensis	3378803	48.5	3746244	Pilosibacter
+GCF_036512875.1	2	Xenorhabdus taiwanensis	3085177	43.5	4019268	Xenorhabdus
+GCF_045061065.1	2	Roseburia faecis	301302	43	3385415	Roseburia
+GCF_015482585.1	2	Mangrovibacillus cuniculi	2593652	38.5	3153416	Mangrovibacillus
+GCF_000009945.1	2	Chlamydia felis Fe/C-56	264202	39.5	1173791	Chlamydia
+GCF_030296615.1	2	Frondihabitans sucicola	1268041	68.5	4680421	Frondihabitans
+GCF_900044015.1	2	Candidatus Hoaglandella endobia	1778263	42.5	636713	Hoaglandella
+GCF_055397175.1	2	Nocardioides nitrophenolicus	60489	72.5	5815021	Nocardioides
+GCF_006094455.1	2	Morganella morganii subsp. morganii	180434	51	3889903	Morganella
+GCF_004103735.1	2	Aminipila luticellarii	2507160	42.5	2750839	Aminipila
+GCF_023913515.1	2157	Natronococcus zhouii	2951804	63.5	4743419	Natronococcus
+GCF_050990895.1	2	Kluyvera georgiana	73098	55	4972621	Kluyvera
+GCF_001685435.2	2	Salimicrobium jeotgali	1230341	46.5	2776927	Salimicrobium
+GCF_020700235.1	2157	Haladaptatus pallidirubidus	1008152	56	6270521	Haladaptatus
+GCF_000170955.2	2	Borreliella valaisiana VS116	445987	27.5	1258864	Borreliella
+GCF_032852305.1	2	Alterisphingorhabdus coralli	3071408	57	3267098	Alterisphingorhabdus
+GCF_007164725.1	2	Dialister hominis	2582419	48	2407548	Dialister
+GCF_022024115.1	2	Prevotella communis	2913614	48.5	3567699	Prevotella
+GCF_008838325.1	2	Tepidiforma bonchosmolovskayae	2601677	70	2746948	Tepidiforma
+GCF_002291445.1	2	Brenneria goodwinii	1109412	53	5360730	Brenneria
+GCF_002355375.1	2	Aneurinibacillus soli	1500254	46	4116770	Aneurinibacillus
+GCF_004296515.1	2	endosymbiont of Pachyrhynchus infernalis	1971488	17.5	226299	endosymbiont
+GCF_965233825.1	2	Roseibium album	311410	56.5	6975131	Roseibium
+GCF_032395985.1	2	Paraflavitalea speifideaquila	3076558	46	8543337	Paraflavitalea
+GCF_000265385.1	2	Aequorivita sublithincola DSM 14238	746697	36	3520671	Aequorivita
+GCF_003324715.1	2	Cereibacter sphaeroides 2.4.1	272943	69	4629754	Cereibacter
+GCF_039880525.1	2	Agrococcus chionoecetis	3153752	71	2665899	Agrococcus
+GCF_051603425.1	2	Selenomonas oralis	3713897	54.5	2601282	Selenomonas
+GCF_007748055.1	2	Kolteria novifilia	2527975	62	7613473	Kolteria
+GCF_000014025.1	2	Aliarcobacter butzleri RM4018	367737	27	2341251	Aliarcobacter
+GCF_013415885.1	2157	Halosimplex rubrum	869889	68	4480147	Halosimplex
+GCF_055397365.1	2	Cellulomonas persica	76861	73.5	3677812	Cellulomonas
+GCF_028401415.2	2	Ningiella algicola	3023715	44.5	4740421	Ningiella
+GCF_023973165.1	2	Arcanobacterium pinnipediorum	1503041	50.5	1952277	Arcanobacterium
+GCF_000235605.1	2	Desulfosporosinus orientis DSM 765	768706	43	5863081	Desulfosporosinus
+GCF_011455495.1	2	Frederiksenia canicola	123824	42.5	2136304	Frederiksenia
+GCF_011764565.1	2	Phytohabitans suffuscus	624315	72	10148719	Phytohabitans
+GCF_015476235.1	2	Caldimonas thermodepolymerans	215580	70.5	3858501	Caldimonas
+GCF_003008575.1	2	Melaminivora suipulveris	2109913	68	3754020	Melaminivora
+GCF_032594095.1	2157	Methanimicrococcus hongohii	3028295	41	2193213	Methanimicrococcus
+GCF_000023105.1	2	Beutenbergia cavernae DSM 12333	471853	73	4669183	Beutenbergia
+GCF_055385895.1	2157	Methanosarcina subterranea	418010	41	5061919	Methanosarcina
+GCF_012530535.1	2	Microcella flavibacter	1804990	72.5	2620736	Microcella
+GCF_017487345.1	2	Brevundimonas pondensis	2774189	67	3550773	Brevundimonas
+GCF_048914685.1	2	Pseudochrobactrum mosebachae	3022250	49.5	3434357	Pseudochrobactrum
+GCF_000190635.1	2	Syntrophobotulus glycolicus DSM 8271	645991	46.5	3406739	Syntrophobotulus
+GCF_030770295.1	2	Lacticaseibacillus styriensis	3068306	48	3134053	Lacticaseibacillus
+GCF_042853465.1	2	Simiduia litorea	1435348	49.5	4429217	Simiduia
+GCF_000018785.1	2	Acholeplasma laidlawii PG-8A	441768	32	1496992	Acholeplasma
+GCF_037335815.1	2157	Salinirubellus litoreus	3131999	67.5	5327573	Salinirubellus
+GCF_000014005.1	2	Candidatus Koribacter versatilis Ellin345	204669	58.5	5650368	Koribacter
+GCF_009746125.1	2	Casimicrobium huifangae	2591109	62.5	4465898	Casimicrobium
+GCF_014337215.1	2	Wansuia hejianensis	2763667	49.5	3949724	Wansuia
+GCF_002950575.1	2	Pontimonas salivibrio	1159327	58.5	1760810	Pontimonas
+GCF_000092465.1	2157	Staphylothermus hellenicus DSM 12710	591019	37	1580347	Staphylothermus
+GCF_047159375.1	2	Enterobacterales bacterium endosymbiont of Anomoneura mori	3132096	17.5	229822	Enterobacterales
+GCF_902381775.1	2	Murdochiella vaginalis	1852373	49.5	1671491	Murdochiella
+GCF_008365275.1	2	Protaetiibacter larvae	2592654	71	2557894	Protaetiibacter
+GCF_018304825.1	2	Chloracidobacterium validum	2821543	60	3659143	Chloracidobacterium
+GCF_059695585.1	2157	Halogranum roseipondis	1089732	63.5	5176245	Halogranum
+GCF_018286635.1	2	Sphingobium phenoxybenzoativorans	1592790	62.5	4828758	Sphingobium
+GCF_038024965.1	2	Candidatus Phytoplasma fraxini	35780	23	598519	Phytoplasma
+GCF_032878975.1	2157	Methanochimaera problematica	2609417	40.5	2312530	Methanochimaera
+GCF_055694025.1	2	Gelidimonas diazotrophica	3477654	55.5	3855409	Gelidimonas
+GCF_003013695.1	2	Pulveribacter suum	2116657	69	3358427	Pulveribacter
+GCF_019720755.1	2	Halosquirtibacter laminarini	3374600	36	4465088	Halosquirtibacter
+GCF_005890135.1	2	Acidipropionibacterium jensenii	1749	68.5	2999408	Acidipropionibacterium
+GCF_008152325.1	2	Crassaminicella thermophila	2599308	31	3083380	Crassaminicella
+GCF_039134705.1	2	Kineothrix sedimenti	3123317	43	4723253	Kineothrix
+GCF_009762775.1	2	Maribellus comscasis	2681766	38.5	7811310	Maribellus
+GCF_000016905.1	2	Thermosipho melanesiensis BI429	391009	31.5	1915238	Thermosipho
+GCF_044740715.1	2	Moraxella veridica	3344666	43.5	2201752	Moraxella
+GCF_000007185.1	2157	Methanopyrus kandleri AV19	190192	61	1694969	Methanopyrus
+GCF_017901175.1	2	Thiothrix unzii	111769	50.5	3724392	Thiothrix
+GCF_023734135.1	2	Sphaerotilus microaerophilus	2914710	69	6058019	Sphaerotilus
+GCF_014274465.1	2	Alloacidobacterium dinghuense	2763107	56	6271114	Alloacidobacterium
+GCF_025264705.1	2	Dactylosporangium aurantiacum	35754	73	11523879	Dactylosporangium
+GCF_030734185.1	2157	Salinirarus marinus	3068310	66	3234179	Salinirarus
+GCF_900476045.1	2	Gemella morbillorum	29391	30.5	1760930	Gemella
+GCF_013177635.1	2	Arcobacter aquimarinus	1315211	27	2520808	Arcobacter
+GCF_000021985.1	2	Thioalkalivibrio sulfidiphilus HL-EbGr7	396588	65	3464554	Thioalkalivibrio
+GCF_000253055.1	2157	Thermoproteus tenax Kra 1	768679	55	1841542	Thermoproteus
+GCF_002209385.1	2	Methylovulum psychrotolerans	1704499	51	4923400	Methylovulum
+GCF_002849835.1	2	Virgibacillus dokdonensis	302167	36.5	4263520	Virgibacillus
+GCF_000165505.1	2	Ilyobacter polytropus DSM 2926	572544	34.5	3132314	Ilyobacter
+GCF_011617105.1	2	Hafnia alvei	569	48.5	4772047	Hafnia
+GCF_055396005.1	2	Pleomorphochaeta naphthae	1895020	29.5	3458095	Pleomorphochaeta
+GCF_000828615.1	2	Thiolapillus brandeum	1076588	56	3153637	Thiolapillus
+GCF_046774425.1	2	Malacoplasma muris	2119	24	1054179	Malacoplasma
+GCF_014352875.1	2	Polaribacter pectinis	2738844	29.5	3471153	Polaribacter
+GCF_001267925.1	2	Herbaspirillum hiltneri N3	1262470	61	4965474	Herbaspirillum
+GCF_020181655.1	2	Pectobacterium colocasium	2878098	51.5	4912018	Pectobacterium
+GCF_041154365.1	2	Fidelibacter multiformis	3377529	45.5	2788509	Fidelibacter
+GCF_052161625.1	2	Brakhagea slesvicensis	3454461	54	5868335	Brakhagea
+GCF_018324255.1	2	Polymorphospora rubra	338584	72	8365212	Polymorphospora
+GCF_031312595.1	2157	Methanolobus sediminis	3072978	41	2798037	Methanolobus
+GCF_055379665.1	2	Halomonas cibimaris	657012	63	2676578	Halomonas
+GCF_000007705.1	2	Chromobacterium violaceum ATCC 12472	243365	65	4751080	Chromobacterium
+GCF_014396385.1	2	Leucobacter denitrificans	683042	60	2404302	Leucobacter
+GCF_022871045.2	2	Alysiella crassa	153491	45.5	2832863	Alysiella
+GCF_015139575.1	2	Klebsiella michiganensis	1134687	56	6041841	Klebsiella
+GCF_000019905.1	2	Exiguobacterium artemiae 255-15	262543	47.5	3040786	Exiguobacterium
+GCF_019856495.1	2	Caldalkalibacillus thermarum TA2.A1	986075	47.5	3344914	Caldalkalibacillus
+GCF_041897805.1	2	Actinokineospora auranticolor	155976	71.5	8488118	Actinokineospora
+GCF_020386615.1	2	Chitinophaga pendula	2849666	47.5	7663439	Chitinophaga
+GCF_000023845.1	2	Cryptobacterium curtum DSM 15641	469378	51	1617804	Cryptobacterium
+GCF_000789255.1	2157	Geoglobus acetivorans	565033	47	1860815	Geoglobus
+GCF_000505725.1	2	Francisella orientalis LADL 07-285A	1356861	32.5	1858987	Francisella
+GCF_001302585.1	2	Kibdelosporangium phytohabitans	860235	68.5	11759770	Kibdelosporangium
+GCF_000484535.1	2	Gloeobacter kilaueensis JS1	1183438	60.5	4724791	Gloeobacter
+GCF_026000695.1	2	Limnospira platensis NIES-39	696747	44.5	6818856	Limnospira
+GCF_000010985.1	2	Deferribacter desulfuricans SSM1	639282	30.5	2542933	Deferribacter
+GCF_016110345.1	2	Fluviibacter phosphoraccumulans	1751046	54	2305339	Fluviibacter
+GCF_009720525.1	2	Gimesia benthica	2608982	52.5	8027492	Gimesia
+GCF_014075995.1	2	Adhaeribacter radiodurans	2745197	41	6935613	Adhaeribacter
+GCF_002355275.1	2	Rhizorhabdus dicambivorans	1850238	65.5	5541299	Rhizorhabdus
+GCF_041199995.1	2	Leptotrichia mesophila	3239303	30	2394387	Leptotrichia
+GCF_056322685.1	2	Ruoffia halotolerans	2748684	36.5	2358443	Ruoffia
+GCF_047553425.1	2	Paenirhizobium cremeum	2813827	62	4853880	Paenirhizobium
+GCF_963678175.1	2	Labilibaculum euxinicum	2686357	36	5114231	Labilibaculum
+GCF_001482365.1	2	Kocuria flava	446860	74	3638342	Kocuria
+GCF_005849285.1	2	Luteithermobacter gelatinilyticus	2582913	54.5	3145891	Luteithermobacter
+GCF_000441555.1	2	Candidatus Profftella armatura	669502	24	464857	Profftella
+GCF_000597865.1	2	Peptoclostridium acidaminophilum DSM 3953	1286171	44	3055036	Peptoclostridium
+GCF_024029675.1	2	Fructilactobacillus carniphilus	2940297	44.5	1491353	Fructilactobacillus
+GCF_001610955.1	2	Geobacillus thermoleovorans	33941	52.5	3499317	Geobacillus
+GCF_055394525.1	2	Maridesulfovibrio salinus	1721088	47.5	4400874	Maridesulfovibrio
+GCF_001399515.1	2	Ketogulonicigenium vulgare	92945	61.5	3276390	Ketogulonicigenium
+GCF_032594115.1	2157	Methanolapillus millepedarum	3028296	43	1969708	Methanolapillus
+GCF_000303155.1	2157	Candidatus Nitrososphaera gargensis Ga9.2	1237085	48.5	2833868	Nitrososphaera
+GCF_001941975.2	2	Sporomusa sphaeroides DSM 2875	1337886	47	5015343	Sporomusa
+GCF_017569225.1	2	Pengzhenrongella sicca	2819238	72.5	4395128	Pengzhenrongella
+GCF_055381615.1	2157	Natronoarchaeum mannanilyticum	926360	66.5	3578268	Natronoarchaeum
+GCF_000013405.1	2	Syntrophus aciditrophicus SB	56780	51.5	3179300	Syntrophus
+GCF_000496595.1	2	Candidatus Liberibacter americanus str. Sao Paulo	1261131	31	1195201	Liberibacter
+GCF_000015225.1	2157	Thermofilum pendens Hrk 5	368408	57.5	1813393	Thermofilum
+GCF_002892185.1	2	Phaeobacter inhibens	221822	60	4248079	Phaeobacter
+GCF_002952055.1	2	Desulfobulbus oralis	1986146	60	2774417	Desulfobulbus
+GCF_003054475.1	2	Nodularia spumigena UHCC 0039	1914872	41	5386612	Nodularia
+GCF_004102945.1	2	Candidatus Velamenicoccus archaeovorus	1930593	53	1974201	Velamenicoccus
+GCF_052828685.1	2	Daquilactobacillus linshuiensis	3463359	31	1396942	Daquilactobacillus
+GCF_000024365.1	2	Nakamurella multipartita DSM 44233	479431	71	6060298	Nakamurella
+GCF_000172155.1	2	Verrucomicrobium spinosum DSM 4136 = JCM 18804	240016	60.5	8220857	Verrucomicrobium
+GCF_003345255.1	2	Pseudothauera hydrothermalis	2184083	63.5	3059321	Pseudothauera
+GCF_016865445.1	2	Mariniplasma anaerobium	2735436	30	1898628	Mariniplasma
+GCF_013315815.1	2	Caproicibacterium lactatifermentans	2666138	50.5	1989979	Caproicibacterium
+GCF_000017565.1	2	Parvibaculum lavamentivorans DS-1	402881	62.5	3914745	Parvibaculum
+GCF_054072535.1	2	Vreelandella sulfidaeris Esulfide1	891402	53.5	4504718	Vreelandella
+GCF_018398935.1	2	Telmatocola sphagniphila	1123043	52.5	6592641	Telmatocola
+GCF_052936025.1	2	Saccharothrix hoggarensis	913853	72.5	7700868	Saccharothrix
+GCF_000172995.2	2157	Halogeometricum borinquense DSM 11551	469382	60	3944467	Halogeometricum
+GCF_054054625.1	2	Pigmentibacter ruber	2683196	30	3660670	Pigmentibacter
+GCF_000185985.2	2	Candidatus Blochmanniella vafra str. BVAF	859654	27.5	722585	Blochmanniella
+GCF_023703795.1	2157	Haloplanus pelagicus	2949995	65.5	3839886	Haloplanus
+GCF_000008665.1	2157	Archaeoglobus fulgidus DSM 4304	224325	48.5	2178400	Archaeoglobus
+GCF_004014855.1	2	Apibacter raozihei	2500547	32	3293048	Apibacter
+GCF_018141545.1	2	Miltoncostaea oceani	2843216	74	4542116	Miltoncostaea
+GCF_000242455.2	2	Singulisphaera acidiphila DSM 18658	886293	62	9755686	Singulisphaera
+GCF_019047465.1	2	Lelliottia amnigena	61646	53	4505532	Lelliottia
+GCF_014876775.1	2157	Infirmifilum lucidum	2776706	54	1625846	Infirmifilum
+GCF_018141425.1	2	Vallitalea guaymasensis	1185412	31	5626074	Vallitalea
+GCF_002776555.1	2	Candidatus Legionella polyplacis	2005262	23	529746	Legionella
+GCF_000710735.2	2	Allofrancisella heilbronnii	1385420	32	1713507	Allofrancisella
+GCF_003391335.1	2	Candidatus Purcelliella pentastirinorum	472834	21	479855	Purcelliella
+GCF_002096055.1	2	Cnuibacter physcomitrellae	1619308	71	4351649	Cnuibacter
+GCF_001028705.1	2	Croceicoccus naphthovorans	1348774	62.5	3863562	Croceicoccus
+GCF_900476065.1	2	Mesomycoplasma hyorhinis	2100	26	838863	Mesomycoplasma
+GCF_000020965.1	2	Dictyoglomus thermophilum H-6-12	309799	33.5	1959987	Dictyoglomus
+GCF_043099335.2	2	Rickettsia finnyi	3348345	32.5	1270764	Rickettsia
+GCF_000230715.2	2157	Natronobacterium gregoryi SP2	797304	62	3788356	Natronobacterium
+GCF_000812665.2	2	Falsihalocynthiibacter arcticus	1579316	53	4376120	Falsihalocynthiibacter
+GCF_024220175.1	2	Paraconexibacter antarcticus	2949664	73	5138448	Paraconexibacter
+GCF_042756445.1	2	Oryzobacter terrae	1620385	73.5	3901071	Oryzobacter
+GCF_000024565.1	2	Streptobacillus moniliformis DSM 12112	519441	26.5	1673280	Streptobacillus
+GCF_003860345.1	2	Caenibius tardaugens NBRC 16725	1219035	61	4358096	Caenibius
+GCF_024266705.1	2157	Natrinema gelatinilyticum	2961571	61	5443578	Natrinema
+GCF_006542685.1	2	Alistipes dispar	2585119	61.5	2962376	Alistipes
+GCF_029338235.1	2157	Haloarcula rara	3033387	65.5	3282213	Haloarcula
+GCF_000143725.1	2	Brachyspira pilosicoli 95/1000	759914	28	2586443	Brachyspira
+GCF_042849255.1	2	Oceaniferula spumae	2979115	52	4648088	Oceaniferula
+GCF_033472595.1	2157	Methanoculleus receptaculi	394967	59	1980381	Methanoculleus
+GCF_036488675.1	2	Sinorhizobium chiapasense	501572	61.5	6868315	Sinorhizobium
+GCF_000214415.1	2157	Methanotorris igneus Kol 5	880724	32.5	1854197	Methanotorris
+GCF_055397165.1	2157	Halopenitus salinus	1198295	65	3007801	Halopenitus
+GCF_001971705.1	2157	Natronorubrum daqingense	588898	61.5	3835796	Natronorubrum
+GCF_020510525.1	2	Quatrionicoccus australiensis	138118	61.5	4171110	Quatrionicoccus
+GCF_000011205.1	2157	Sulfurisphaera tokodaii str. 7	273063	33	2694756	Sulfurisphaera
+GCF_007858975.2	2	Dickeya poaceiphila	568768	52.5	4317154	Dickeya
+GCF_000007365.1	2	Buchnera aphidicola str. Sg (Schizaphis graminum)	198804	25.5	641454	Buchnera
+GCF_000234805.1	2157	Pyrobaculum ferrireducens	1104324	57	2467972	Pyrobaculum
+GCF_000009185.1	2157	Haloquadratum walsbyi DSM 16790	362976	48	3179361	Haloquadratum
+GCF_024299005.1	2	Neoehrlichia mikurensis	89586	27	1236870	Neoehrlichia
+GCF_003932735.1	2	Rickettsiales endosymbiont of Stachyamoeba lipophora	2486578	33	1738386	Rickettsiales
+GCF_042854845.1	2	Maricurvus nonylphenolicus	1008307	49	5859353	Maricurvus
+GCF_024662215.1	2157	Methanoplanus endosymbiosus	33865	42.5	3163021	Methanoplanus
+GCF_029338355.1	2157	Halosegnis marinus	3034023	70.5	2811024	Halosegnis
+GCF_046195335.1	2157	Methanospirillum lacunae	668570	43	3777932	Methanospirillum
+GCF_000223395.1	2157	Pyrolobus fumarii 1A	694429	55	1843267	Pyrolobus
+GCF_000010645.1	2	Candidatus Azobacteroides pseudotrichonymphae genomovar. CFP2	511995	33	1224919	Azobacteroides
+GCF_005473905.2	2	Ruminiclostridium herbifermentans	2488810	33	4817678	Ruminiclostridium
+GCF_000017945.1	2157	Ignicoccus hospitalis KIN4/I	453591	56.5	1297538	Ignicoccus
+GCF_014857065.1	2	Blochmannia endosymbiont of Colobopsis nipponica	2681987	28.5	728116	Blochmannia
+GCF_000012545.1	2157	Methanosphaera stadtmanae DSM 3091	339860	27.5	1767403	Methanosphaera
+GCF_005222525.1	2157	Metallosphaera sedula	43687	46	2202576	Metallosphaera
+GCF_055382585.1	2157	Methanocalculus pumilus	152007	51	2143944	Methanocalculus
+GCF_000258425.1	2157	Fervidicoccus fontis Kam940	1163730	37.5	1319206	Fervidicoccus
+GCF_041861885.3	2	Haloimpatiens sporogenes	3298609	29.5	3035062	Haloimpatiens
+GCF_000152265.2	2157	Ferroplasma acidarmanus Fer1	333146	36.5	1935211	Ferroplasma
+GCF_000017185.1	2157	Methanococcus aeolicus Nankai-3	419665	30	1569500	Methanococcus
+GCF_002156965.1	2157	Candidatus Nitrosomarinus catalinensis	1898749	31.5	1360076	Nitrosomarinus
+GCF_004214795.1	2	Malaciobacter pacificus	1080223	28	2657991	Malaciobacter
+GCF_059995185.1	2157	Candidatus Methanoglobus nevadensis	3043371	47	1671742	Methanoglobus
+GCF_023973145.1	2157	Natronosalvus vescus	2953881	62	3836670	Natronosalvus
+GCF_025148965.1	2	Intestinibacter bartlettii	261299	29	3006269	Intestinibacter
+GCF_000217995.1	2157	Methanosalsum zhilinae DSM 4017	679901	39	2138444	Methanosalsum
+GCF_000828815.1	2	Candidatus Tachikawaea gelatinosa	1410383	25	708439	Tachikawaea
+GCF_902860225.1	2	Candidatus Azoamicus ciliaticola	2652803	24.5	292520	Azoamicus
+GCF_002688585.1	2	Candidatus Allofontibacter communis	1925548	29	1160202	Allofontibacter
+GCF_000019345.1	2	Ureaplasma parvum serovar 3 str. ATCC 27815	505682	25.5	751679	Ureaplasma
+GCF_019923565.1	2	Candidatus Schneideria nysicola	1081631	29	572184	Schneideria
+GCF_027554905.1	2157	Methanothermobacter thermautotrophicus	145262	49.5	1751429	Methanothermobacter
+GCF_029910555.1	2	Candidatus Psyllophila symbiotica	2916464	18.5	231767	Psyllophila
+GCF_033097485.1	2157	Pyrofollis japonicus	3060460	49.5	2005174	Pyrofollis
+GCF_003268615.1	2	Blattabacterium clevelandi	164516	24.5	620771	Blattabacterium
+GCF_055389015.1	2	Exilispira thermophila	478105	23.5	3076775	Exilispira
+GCF_000213215.1	2157	Acidianus hospitalis W1	933801	34	2137654	Acidianus
+GCF_000147875.1	2157	Methanolacinia petrolearia DSM 11571	679926	47.5	2843290	Methanolacinia
+GCF_013407185.1	2157	Nitrosopumilus ureiphilus	1470067	33.5	2171418	Nitrosopumilus
+GCF_055398215.1	2157	Thermocladium modestius	62609	52.5	1903084	Thermocladium
+GCF_000231015.2	2157	Desulfurococcus amylolyticus DSM 16532	768672	45	1384116	Desulfurococcus
+GCF_026410925.1	2157	Halovenus salina	1510225	60	3769933	Halovenus
+GCF_001543325.1	2	Lutibacter profundi	1622118	30	2966978	Lutibacter
+GCF_036812735.1	2	Terrisporobacter glycolicus ATCC 14880 = DSM 1288	1121315	28.5	4060596	Terrisporobacter
+GCF_056790205.1	2	Candidatus Insignibacter tubulum	1070112	30	866627	Insignibacter
+GCF_055392325.1	2157	Acidilobus aceticus	105851	57	1494469	Acidilobus
+GCF_964031065.1	2	Alphaproteobacteria bacterium endosymbiont of Tiliacea citrago	3077944	27.5	523818	Alphaproteobacteria
+GCF_002214165.1	2157	Candidatus Mancarchaeum acidiphilum	1920749	39.5	952257	Mancarchaeum
+GCF_964019745.1	2	Candidatus Zinderia endosymbiont of Aphrophora alni	3077951	17	336619	Zinderia
+GCF_000093065.1	2	Candidatus Riesia pediculicola USDA	515618	28.5	582127	Riesia
+GCF_002787055.1	2157	Candidatus Nitrosotenuis aquarius	1846278	42	1697207	Nitrosotenuis
+GCF_001956695.1	2	Poseidonibacter parvus	1850254	27.5	2866429	Poseidonibacter
+GCF_049075655.1	2157	Methanothermococcus jasoni	3156486	32	1670680	Methanothermococcus
+GCF_000317795.1	2157	Caldisphaera lagunensis DSM 15908	1056495	30	1546846	Caldisphaera
+GCF_000264495.1	2157	Thermogladius calderae 1633	1184251	55.5	1356318	Thermogladius
+GCF_000063445.1	2157	Methanocella arvoryzae MRE50	351160	54.5	3179916	Methanocella
+GCF_012562765.1	2	Enterobacteriaceae endosymbiont of Plateumaris pusilla	2675795	20.5	519975	Enterobacteriaceae
+GCF_018128265.1	2	Cellulosimicrobium cellulans	1710	74.5	4411608	Cellulosimicrobium
+GCF_023169545.1	2157	Nanobdella aerobiophila	2586965	24.5	668961	Nanobdella
+GCF_051094275.1	2	symbiont of Argiope bruennichi	2810479	24	575551	symbiont
+GCF_020541245.1	2	Candidatus Annandia pinicola	1345117	18.5	348580	Annandia
+GCF_014235185.1	2	Pseudonocardia petroleophila	37331	74	6490139	Pseudonocardia
+GCF_023169965.1	2	Anaeromyxobacter paludicola	2918171	74	4590331	Anaeromyxobacter
+GCF_001563245.1	2157	Methanobrevibacter olleyae	294671	27	2201192	Methanobrevibacter
+GCF_000092185.1	2157	Thermosphaera aggregans DSM 11486	633148	46.5	1316595	Thermosphaera
+GCF_029232205.1	2157	Candidatus Nanohalovita haloferacivicina	2978046	45	1046959	Nanohalovita
+GCF_008000775.2	2157	Promethearchaeum syntrophicum	2594042	31	4324194	Promethearchaeum
+GCF_001242845.1	2	Candidatus Westeberhardia cardiocondylae	1594731	23.5	532684	Westeberhardia
+GCF_003710105.1	2	Georgenia faecalis	2483799	74	3432109	Georgenia
+GCF_029338515.1	2157	Haloglomus litoreum	3034026	69	4695480	Haloglomus
+GCF_007970665.1	2	Baekduia soli	496014	74	5212251	Baekduia
+GCF_055398255.1	2157	Sulfophobococcus zilligii	53426	39	1402993	Sulfophobococcus
+GCF_014701195.1	2	Tepiditoga spiralis	2108365	26	2502404	Tepiditoga
+GCF_036323395.1	2157	Pyrodictium abyssi	54256	59	2224219	Pyrodictium
+GCF_000215995.1	2157	Pyrococcus yayanosii CH1	529709	51.5	1716818	Pyrococcus
+GCF_002354875.1	2	Actinosynnema pretiosum	42197	74	8131572	Actinosynnema
+GCF_055381565.1	2157	Haloparvum alkalitolerans	1042953	69	3143340	Haloparvum
+GCF_000196655.1	2157	Methanohalobium evestigatum Z-7303	644295	36.5	2406232	Methanohalobium
+GCF_000204415.1	2157	Methanothrix soehngenii GP6	990316	51	3026645	Methanothrix
+GCF_000019605.1	2157	Candidatus Korarchaeum cryptofilum OPF8	374847	49	1590757	Korarchaeum
+GCF_030295325.1	2	Haliovirga abyssi	2996794	26.5	2725473	Haliovirga
+GCF_000812185.1	2157	Candidatus Nitrosopelagicus brevis	1410606	33	1232128	Nitrosopelagicus
+GCF_000195915.1	2157	Thermoplasma acidophilum DSM 1728	273075	46	1564906	Thermoplasma
+GCF_020405185.1	2157	Halomicrobium salinisoli	2878391	69	3846467	Halomicrobium
+GCF_038024865.1	2157	Oxyplasma meridianum	3073602	40	1676007	Oxyplasma
+GCF_055389385.1	2157	Caldococcus noboribetus	57174	56	1517127	Caldococcus
+GCF_000008265.1	2157	Picrophilus oshimae DSM 9789	1122961	36	1545895	Picrophilus
+GCF_019704315.1	2157	Stygiolobus caldivivus	2824673	40	2958410	Stygiolobus
+GCF_055392295.1	2157	Methanothermus sociabilis	2181	31.5	1265941	Methanothermus
+GCF_030505615.1	2157	Salinibaculum rarum	3058903	60.5	3543659	Salinibaculum
+GCF_028532485.1	2	Iamia majanohamensis	467976	75	4576919	Iamia
+GCF_055379965.1	2157	Halostagnicola alkaliphila	691825	59.5	4895172	Halostagnicola
+GCF_050886295.1	2157	Tardisphaera miroshnichenkoae	3025951	53.5	1429880	Tardisphaera
+GCF_000287275.1	2	Candidatus Carsonella ruddii HC isolate Thao2000	1202538	14	166163	Carsonella
+GCF_053760525.1	2	Candidatus Vidania fulgoroideorum	881286	17.5	123178	Vidania
+GCF_000582535.1	2	Candidatus Hepatoplasma crinochetorum Av	1427984	22.5	657101	Hepatoplasma
+GCF_000017625.1	2157	Methanoregula boonei 6A8	456442	54.5	2542943	Methanoregula
+GCF_026684035.1	2157	Methanogenium organophilum	2199	50	2648164	Methanogenium
+GCF_001447915.1	2	Candidatus Karelsulcia muelleri	336810	24	190657	Karelsulcia
+GCF_000247565.1	2	Wigglesworthia glossinidia endosymbiont of Glossina morsitans morsitans (Yale colony)	1142511	25	719535	Wigglesworthia
+GCF_000015145.1	2157	Hyperthermus butylicus DSM 5456	415426	53.5	1667163	Hyperthermus
+GCF_000025505.1	2157	Ferroglobus placidus DSM 10642	589924	44	2196266	Ferroglobus
+GCF_000292685.1	2	Candidatus Portiera aleyrodidarum BT-B-HRs	1206109	26	358242	Portiera
+GCF_020541265.1	2	Candidatus Profftia lariciata	1987921	22.5	1206213	Profftia
+GCF_964059955.1	2	Sodalis-like secondary symbiont of Drepanosiphum platanoidis	2994493	17.5	472091	Sodalis-like

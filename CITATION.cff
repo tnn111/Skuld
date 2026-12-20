@@ -1,0 +1,38 @@
+# How to cite Skuld, in the form GitHub ("Cite this repository") and Zenodo read. The paper is the arXiv preprint
+# arXiv:2612.25540 (2026-12-15). After the release: the release's Zenodo DOI (identifiers).
+cff-version: 1.2.0
+message: "If you use Skuld, please cite the paper below, and this software by its version."
+title: "Skuld"
+abstract: "Skuld finds the protein-coding genes in bacterial and archaeal genomes. It combines evidence about genes (the genome's own coding and start statistics, profiles of protein families and a protein language model) in one probabilistic model."
+version: 0.1.0
+date-released: 2026-12-20
+type: software
+license: GPL-3.0-or-later
+repository-code: "https://github.com/tnn111/Skuld"
+keywords:
+  - gene calling
+  - gene prediction
+  - prokaryotic genomes
+  - genome annotation
+  - protein language model
+authors:
+  - family-names: "Lui"
+    given-names: "Lauren Michelle"
+    alias: "lmlui"
+    affiliation: "Environmental Genomics and Systems Biology Division, Lawrence Berkeley National Laboratory, Berkeley, CA"
+  - family-names: "Nielsen"
+    given-names: "Torben Noerup"
+    alias: "tnn111"
+    affiliation: "Jorgmundir, Tacoma, WA"
+preferred-citation:
+  type: article
+  title: "Skuld: a prokaryotic gene caller that weighs evidence from the genome, protein profiles and a protein language model"
+  journal: "arXiv"
+  year: 2026
+  doi: "10.48550/arXiv.2612.25540"
+  url: "https://arxiv.org/abs/2612.25540"
+  authors:
+    - family-names: "Lui"
+      given-names: "Lauren Michelle"
+    - family-names: "Nielsen"
+      given-names: "Torben Noerup"
