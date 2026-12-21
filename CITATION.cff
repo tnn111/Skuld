@@ -1,11 +1,19 @@
 # How to cite Skuld, in the form GitHub ("Cite this repository") and Zenodo read. The paper is the arXiv preprint
-# arXiv:2612.25540 (2026-12-15). After the release: the release's Zenodo DOI (identifiers).
+# arXiv:2612.25540 (2026-12-15). Zenodo archives each release with its own DOI (identifiers).
 cff-version: 1.2.0
 message: "If you use Skuld, please cite the paper below, and this software by its version."
 title: "Skuld"
 abstract: "Skuld finds the protein-coding genes in bacterial and archaeal genomes. It combines evidence about genes (the genome's own coding and start statistics, profiles of protein families and a protein language model) in one probabilistic model."
 version: 0.1.0
 date-released: 2026-12-20
+doi: 10.5281/zenodo.25467220
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25467220
+    description: "All versions of Skuld, archived at Zenodo; resolves to the newest version"
+  - type: doi
+    value: 10.5281/zenodo.25467221
+    description: "Skuld 0.1.0, archived at Zenodo"
 type: software
 license: GPL-3.0-or-later
 repository-code: "https://github.com/tnn111/Skuld"

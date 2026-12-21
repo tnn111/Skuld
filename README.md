@@ -2,6 +2,10 @@
   <img src="https://raw.githubusercontent.com/tnn111/Skuld/main/docs/images/skuld_logo.png" alt="Skuld logo" width="300">
 </p>
 
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.25467220"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25467220.svg" alt="DOI"></a>
+</p>
+
 Skuld finds the protein-coding genes in bacterial and archaeal genomes.
 
 ```bash
@@ -217,7 +221,9 @@ If you use Skuld, please cite the paper:
 Lui LM, Nielsen TN. Skuld: a prokaryotic gene caller that weighs evidence from the genome, protein profiles and a protein
 language model. arXiv:2612.25540 (2026). https://doi.org/10.48550/arXiv.2612.25540
 
-Please also cite the version of Skuld you used; each release is archived at Zenodo with its own DOI.
+Please also cite the version of Skuld you used; each release is archived at Zenodo with its own DOI. Skuld 0.1.0 is
+[10.5281/zenodo.25467221](https://doi.org/10.5281/zenodo.25467221), and
+[10.5281/zenodo.25467220](https://doi.org/10.5281/zenodo.25467220) always leads to the newest version.
 [CITATION.cff](https://github.com/tnn111/Skuld/blob/main/CITATION.cff) gives the citation in the form GitHub and Zenodo read.
 
 ## License
